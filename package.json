@@ -1,0 +1,17 @@
+{
+  "name": "help-and-happiness-warehouse-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack website for HELP AND HAPPINESS Warehouse and Logistics (Shanghai, China)",
+  "scripts": {
+    "dev": "concurrently --names API,WEB --prefix-colors cyan,magenta \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:backend": "npm --prefix backend test"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
